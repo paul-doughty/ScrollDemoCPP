@@ -149,13 +149,13 @@ This means update logic progresses at 50 Hz even if render/display timing fluctu
 
 ```mermaid
 flowchart LR
-    A[Measure frame delta] --> B[Clamp to 0.1s max]
-    B --> C[Add to accumulator]
-    C --> D{accumulator >= 1/50?}
-    D -->|Yes| E[Demo::update(1/50)]
-    E --> F[accumulator -= 1/50]
+    A["Measure frame delta"] --> B["Clamp delta to 0.1s max"]
+    B --> C["Add delta to accumulator"]
+    C --> D{"accumulator >= fixed step?"}
+    D -->|Yes| E["Call Demo update (fixed step)"]
+    E --> F["Subtract fixed step from accumulator"]
     F --> D
-    D -->|No| G[Demo::render]
+    D -->|No| G["Call Demo render"]
 ```
 
 ---

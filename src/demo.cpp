@@ -377,10 +377,10 @@ void Demo::drawBall(const Ball& ball, bool inFront) {
 }
 
 void Demo::drawCorners() const {
-    drawSpriteCell(32, 0, 0);
-    drawSpriteCell(33, 240, 0);
-    drawSpriteCell(34, 0, 176);
-    drawSpriteCell(35, 240, 176);
+    drawSpriteCell(34, 0, 0);
+    drawSpriteCell(35, 240, 0);
+    drawSpriteCell(32, 0, 176);
+    drawSpriteCell(33, 240, 176);
 }
 
 void Demo::render() {
