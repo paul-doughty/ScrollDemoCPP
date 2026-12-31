@@ -7,7 +7,7 @@
 #define AYEMU_DEFAULT_CHIP_FREQ 1773400
 
 #include <stdio.h>
-#include <malloc.h>
+#include <stdlib.h>
 typedef unsigned char ayemu_ay_reg_frame_t[14];
 
 #include <time.h>
